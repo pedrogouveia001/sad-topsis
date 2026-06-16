@@ -1,14 +1,14 @@
-# Nexus TOPSIS — Proximidade à Solução Ideal
+# SAD TOPSIS — Proximidade à Solução Ideal
 
-Este repositório é o módulo independente do ecossistema **NEXUS MCDM**, configurado para operar exclusivamente com o método **TOPSIS**.
+Este repositório é o módulo independente do ecossistema **SAD MCDM**, configurado para operar exclusivamente com o método **TOPSIS**.
 
 ---
 
 ## 🎨 Identidade Visual e Branding
-- **Nome Oficial:** Nexus TOPSIS
+- **Nome Oficial:** SAD TOPSIS
 - **Cores Oficiais:** Safira (`#2563EB`) e Platina/Prata (`#E2E8F0`)
 - **Conceito Visual:** Vetores de distância apontando para polos ideais (Solução Ideal Positiva e Solução Ideal Negativa).
-- **Copyright:** Direitos Reservados © 2026 NEXUS-MCDM. Todos os direitos reservados.
+- **Copyright:** Direitos Reservados © 2026 SAD-MCDM. Todos os direitos reservados.
 
 ---
 
